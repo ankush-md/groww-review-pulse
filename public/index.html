@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review Pulse: Groww reviews to weekly update</title>
+<meta name="description" content="Turns public Groww reviews into a weekly product pulse and a fee explainer. Nothing is saved or drafted until a person approves.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top"><p>Review Pulse <span>for Groww</span></p><button id="restart" type="button" class="link" hidden>Start again</button></header>
+<main>
+  <section id="start">
+    <h1>Turn app reviews into a weekly update</h1>
+    <p class="lead">You get a product pulse for the team and a clear explanation of the fee users are confused about. Nothing is saved or drafted until you approve it.</p>
+    <div class="choices">
+      <div class="choice">
+        <h2>Groww reviews</h2>
+        <p>7,088 public reviews from Google Play and the App Store, 3 Oct to 24 Dec 2026.</p>
+        <button id="run-sample" class="primary" type="button">Analyse these reviews</button>
+        <a href="/reviews_all.csv" download>Download the CSV</a>
+      </div>
+      <div class="choice">
+        <h2>Your own CSV</h2>
+        <p>Needs columns named date, rating and review. The newest 150 low-rated reviews are read, and the file is not stored.</p>
+        <input id="file" type="file" accept=".csv,text/csv" class="sr"><label for="file" class="secondary">Choose a CSV</label>
+        <a href="/sample_reviews.csv" download>Download a sample CSV</a>
+      </div>
+    </div>
+  </section>
+  <section id="progress" hidden aria-live="polite"><h1 id="p-title">Reading reviews</h1><p id="p-text" class="lead"></p><progress id="bar" max="100" value="5"></progress></section>
+  <p id="error" class="error" role="alert" hidden></p>
+  <section id="out" hidden>
+    <p id="saved" class="notice" hidden>The writing model is busy, so this shows a saved run of the same reviews.</p>
+    <h1 id="headline" tabindex="-1"></h1>
+    <div class="grid">
+      <div><h2>Themes</h2><ol id="themes" class="themes"></ol><p id="themes-note" class="small"></p></div>
+      <div><h2>Fee complaints by type</h2><ul id="fees" class="themes"></ul><p id="fees-note" class="small"></p><blockquote id="fee-quote"></blockquote></div>
+    </div>
+    <div class="docs">
+      <article class="doc"><div class="doc-h"><h2>Weekly pulse</h2><span id="wc" class="small"></span></div><div id="pulse" class="prose"></div></article>
+      <article class="doc"><div class="doc-h"><h2>Fee explainer</h2><span id="chk" class="small"></span></div><div id="explainer" class="prose"></div></article>
+    </div>
+    <section id="gate" class="gate" aria-labelledby="gate-h">
+      <h2 id="gate-h">Approve before anything is saved</h2>
+      <p>If you approve, two things happen: this entry is added to the team notes, and an email draft is created. The email is never sent.</p>
+      <details id="live"><summary>Use the owner's Google account</summary><label for="pass">Owner passcode</label><input id="pass" type="password" autocomplete="off"><p class="small">Without a passcode this runs as a demo: you see the entry and the draft, but no Google account is touched.</p></details>
+      <div class="actions"><button id="approve" class="primary" type="button">Approve</button><button id="reject" class="secondary" type="button">Reject</button></div>
+    </section>
+    <section id="result" hidden tabindex="-1" aria-live="polite"></section>
+  </section>
+</main>
+<footer>Student project, not affiliated with Groww. Facts only, no investment advice.</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>

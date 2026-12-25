@@ -1,0 +1,64 @@
+{
+ "date": "26 Dec 2026",
+ "period": "3 Oct 2026 to 24 Dec 2026",
+ "total": 7088,
+ "read": 1138,
+ "themes": [
+  {
+   "key": "trading",
+   "name": "Order execution and app stability",
+   "count": 268,
+   "share": 24,
+   "summary": "Reviewers say the app frequently hangs or lags during order placement."
+  },
+  {
+   "key": "support",
+   "name": "Support and account access",
+   "count": 224,
+   "share": 20,
+   "summary": "Reviewers say customer support wait times are excessively long."
+  },
+  {
+   "key": "features",
+   "name": "Features and usability",
+   "count": 214,
+   "share": 19,
+   "summary": "Reviewers say chart settings reset and cannot be saved reliably."
+  }
+ ],
+ "quotes": [
+  {
+   "id": "R01088",
+   "text": "The app is getting hanged multiple times a day, Dev team please look into it otherwise it will become a big issue",
+   "store": "Google Play",
+   "date": "2026-12-11",
+   "rating": 2,
+   "theme": "Order execution and app stability"
+  },
+  {
+   "id": "R05825",
+   "text": "Called their customer support team and waited more than 21 minutes even I was caller 1 in waiting list, but no response.",
+   "store": "Google Play",
+   "date": "2026-10-17",
+   "rating": 1,
+   "theme": "Support and account access"
+  },
+  {
+   "id": "R05449",
+   "text": "now last 1 week i faced bugs in chart, i am enable to save indicaters settings, after 3-4 days its reset automatically.",
+   "store": "Google Play",
+   "date": "2026-10-21",
+   "rating": 1,
+   "theme": "Features and usability"
+  }
+ ],
+ "observation": "Of 141 fee complaints, 66 are about brokerage and 63 don't say which charge. 22 say a cost was hidden, unexpected or unexplained.",
+ "trend": "No theme rose by more than 10% in the last 4 weeks compared with the weeks before.",
+ "actions": [
+  "Show full brokerage, tax and charge breakdown on order confirmation screen.",
+  "Display a loading indicator with retry option when orders fail due to lag.",
+  "Add real‑time queue position and callback request in the chat interface."
+ ],
+ "markdown": "## Weekly Product Pulse: Groww, 26 Dec 2026\nBased on 1,138 low-rated reviews out of 7,088 (3 Oct 2026 to 24 Dec 2026).\n\n**Top themes**\n1. **Order execution and app stability** (268): Reviewers say the app frequently hangs or lags during order placement.\n2. **Support and account access** (224): Reviewers say customer support wait times are excessively long.\n3. **Features and usability** (214): Reviewers say chart settings reset and cannot be saved reliably.\n\n**What users say**\n- \"The app is getting hanged multiple times a day, Dev team please look into it otherwise it will become a big issue\" (Google Play, 2★)\n- \"Called their customer support team and waited more than 21 minutes even I was caller 1 in waiting list, but no response.\" (Google Play, 1★)\n- \"now last 1 week i faced bugs in chart, i am enable to save indicaters settings, after 3-4 days its reset automatically.\" (Google Play, 1★)\n\n**Key observation**\nOf 141 fee complaints, 66 are about brokerage and 63 don't say which charge. 22 say a cost was hidden, unexpected or unexplained. No theme rose by more than 10% in the last 4 weeks compared with the weeks before.\n\n**Action ideas**\n1. Show full brokerage, tax and charge breakdown on order confirmation screen.\n2. Display a loading indicator with retry option when orders fail due to lag.\n3. Add real‑time queue position and callback request in the chat interface.",
+ "words": 226
+}

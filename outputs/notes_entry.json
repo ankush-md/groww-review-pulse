@@ -1,0 +1,23 @@
+{
+  "date": "26 Dec 2026",
+  "top_themes": [
+    "Order execution and app stability",
+    "Support and account access",
+    "Features and usability"
+  ],
+  "weekly_pulse": "## Weekly Product Pulse: Groww, 26 Dec 2026\nBased on 1,138 low-rated reviews out of 7,088 (3 Oct 2026 to 24 Dec 2026).\n\n**Top themes**\n1. **Order execution and app stability** (268): Reviewers say the app frequently hangs or lags during order placement.\n2. **Support and account access** (224): Reviewers say customer support wait times are excessively long.\n3. **Features and usability** (214): Reviewers say chart settings reset and cannot be saved reliably.\n\n**What users say**\n- \"The app is getting hanged multiple times a day, Dev team please look into it otherwise it will become a big issue\" (Google Play, 2★)\n- \"Called their customer support team and waited more than 21 minutes even I was caller 1 in waiting list, but no response.\" (Google Play, 1★)\n- \"now last 1 week i faced bugs in chart, i am enable to save indicaters settings, after 3-4 days its reset automatically.\" (Google Play, 1★)\n\n**Key observation**\nOf 141 fee complaints, 66 are about brokerage and 63 don't say which charge. 22 say a cost was hidden, unexpected or unexplained. No theme rose by more than 10% in the last 4 weeks compared with the weeks before.\n\n**Action ideas**\n1. Show full brokerage, tax and charge breakdown on order confirmation screen.\n2. Display a loading indicator with retry option when orders fail due to lag.\n3. Add real‑time queue position and callback request in the chat interface.",
+  "identified_fee_issue": "Brokerage, and why a trade costs more than the brokerage",
+  "explanation_bullets": [
+    "Brokerage on stocks is 0.1% of the order value or ₹20, whichever is lower, with a ₹5 minimum.",
+    "By that formula, orders from ₹200 to ₹5,000 are charged ₹5, and orders of ₹20,000 or more are charged ₹20.",
+    "Brokerage applies to each executed order, so buying a stock and selling it later are charged separately.",
+    "Futures and options are charged a flat ₹20 per executed order.",
+    "Selling shares from a demat account also has a DP charge: ₹16.50 to Groww plus ₹3.50 to the depository (₹3.25 for women). Groww's part is ₹0 when the sale value is below ₹100.",
+    "STT, stamp duty, exchange and SEBI charges are added separately. 18% GST applies to all of these fees except STT and stamp duty."
+  ],
+  "source_links": [
+    "https://groww.in/pricing",
+    "https://groww.in/pricing/futures-and-options"
+  ],
+  "last_checked": "26 Dec 2026"
+}
